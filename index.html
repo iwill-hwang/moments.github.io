@@ -1,13 +1,177 @@
-<!-- index.html -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>웹 호스팅</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Moments - Capture Your Life's Moments</title>
+  <meta name="description" content="Moments is an iOS app that helps users capture and share their special moments effortlessly, enhancing their storytelling experience." />
+  <meta property="og:title" content="Moments - Capture Your Life's Moments" />
+  <meta property="og:description" content="Moments is an iOS app that helps users capture and share their special moments effortlessly, enhancing their storytelling experience." />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
-    git pages 입니다.
+  <div class="min-h-screen bg-gradient-to-b from-slate-50 to-white">
+    <!-- Header -->
+    <header class="container mx-auto px-4 py-8">
+      <nav class="flex justify-between items-center mb-16">
+        <div class="flex items-center gap-2">
+          <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-cyan-400 rounded-xl flex items-center justify-center">
+            <!-- Sparkles icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-white">
+              <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>
+              <path d="M20 3v4"/>
+              <path d="M22 5h-4"/>
+              <path d="M4 17v2"/>
+              <path d="M5 18H3"/>
+            </svg>
+          </div>
+          <span class="text-2xl font-semibold">Moments</span>
+        </div>
+        <a href="mailto:hbull@hanmail.net" class="flex items-center gap-2 px-4 py-2 text-slate-600 hover:text-slate-900 transition-colors">
+          <!-- Mail icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+            <rect width="20" height="16" x="2" y="4" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          Contact
+        </a>
+      </nav>
+
+      <!-- Hero -->
+      <div class="grid lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
+        <div class="space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-sm font-medium">
+            <!-- Apple icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+              <path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z"/>
+              <path d="M10 2c1 .5 2 2 2 5"/>
+            </svg>
+            iOS Only
+          </div>
+          <h1 class="text-5xl lg:text-6xl font-bold text-slate-900 leading-tight">
+            Capture Your
+            <span class="block text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-cyan-400">Life's Moments</span>
+          </h1>
+          <p class="text-xl text-slate-600 leading-relaxed">A beautiful timeline to organize your thoughts, memories, and daily inspirations. Keep everything that matters in one elegant place.</p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#download" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-black text-white rounded-2xl font-medium hover:bg-slate-800 transition-colors">
+              <!-- Apple icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                <path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z"/>
+                <path d="M10 2c1 .5 2 2 2 5"/>
+              </svg>
+              Download on App Store
+            </a>
+            <a href="#features" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-slate-900 rounded-2xl font-medium border-2 border-slate-200 hover:border-slate-300 transition-colors">
+              Learn More
+            </a>
+          </div>
+        </div>
+        <div class="relative flex justify-center lg:justify-end">
+          <div class="relative">
+            <div class="absolute inset-0 bg-gradient-to-r from-blue-400 to-cyan-400 rounded-[3rem] blur-3xl opacity-20"></div>
+            <img src="screenshot.png" alt="Moments app interface showing timeline view" class="relative w-full max-w-sm drop-shadow-2xl" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Features -->
+    <section id="features" class="container mx-auto px-4 py-24">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-slate-900 mb-4">Everything you need to remember</h2>
+        <p class="text-xl text-slate-600 max-w-2xl mx-auto">Moments brings together all your important information in a beautiful, organized timeline</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+        <!-- Timeline View -->
+        <div class="p-8 bg-white rounded-2xl border border-slate-200 hover:border-blue-300 hover:shadow-lg transition-all">
+          <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-4">
+            <!-- Calendar icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-blue-600">
+              <path d="M8 2v4"/>
+              <path d="M16 2v4"/>
+              <rect width="18" height="18" x="3" y="4" rx="2"/>
+              <path d="M3 10h18"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-slate-900 mb-2">Timeline View</h3>
+          <p class="text-slate-600">Organize your moments chronologically with an intuitive timeline interface that makes browsing effortless</p>
+        </div>
+        <!-- Rich Media -->
+        <div class="p-8 bg-white rounded-2xl border border-slate-200 hover:border-blue-300 hover:shadow-lg transition-all">
+          <div class="w-12 h-12 bg-cyan-100 rounded-xl flex items-center justify-center mb-4">
+            <!-- Image icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-cyan-600">
+              <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/>
+              <circle cx="9" cy="9" r="2"/>
+              <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-slate-900 mb-2">Rich Media</h3>
+          <p class="text-slate-600">Add images, links, notes, and more to each moment. Create visually stunning entries that capture the full story</p>
+        </div>
+        <!-- Smart Organization -->
+        <div class="p-8 bg-white rounded-2xl border border-slate-200 hover:border-blue-300 hover:shadow-lg transition-all">
+          <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-4">
+            <!-- Book Open icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-purple-600">
+              <path d="M12 7v14"/>
+              <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-slate-900 mb-2">Smart Organization</h3>
+          <p class="text-slate-600">Tag and categorize your moments for easy retrieval. Find what you need when you need it</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="container mx-auto px-4 py-24">
+      <div class="max-w-4xl mx-auto bg-gradient-to-br from-blue-500 to-cyan-400 rounded-3xl p-12 text-center text-white">
+        <h2 class="text-4xl font-bold mb-4">Start capturing your moments today</h2>
+        <p class="text-xl mb-8 text-blue-50">Available exclusively for iOS devices</p>
+        <a href="#download" id="download" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-black text-white rounded-2xl font-medium hover:bg-slate-800 transition-colors">
+          <!-- Apple icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+            <path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z"/>
+            <path d="M10 2c1 .5 2 2 2 5"/>
+          </svg>
+          Download on App Store
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="container mx-auto px-4 py-12 border-t border-slate-200">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-cyan-400 rounded-lg flex items-center justify-center">
+            <!-- Sparkles icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-white">
+              <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>
+              <path d="M20 3v4"/>
+              <path d="M22 5h-4"/>
+              <path d="M4 17v2"/>
+              <path d="M5 18H3"/>
+            </svg>
+          </div>
+          <span class="text-lg font-semibold text-slate-900">Moments</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="mailto:hbull@hanmail.net" class="flex items-center gap-2 text-slate-600 hover:text-slate-900 transition-colors">
+            <!-- Mail icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+              <rect width="20" height="16" x="2" y="4" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            hbull@hanmail.net
+          </a>
+        </div>
+        <p class="text-slate-500 text-sm">&copy; 2026 Moments. iOS only.</p>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
